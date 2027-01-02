@@ -2,7 +2,7 @@
 
 군밤이가 Claude, ChatGPT(Codex 한도), 뮤즈, Gemini, 그록 사용량을 지켜봐 주는 안드로이드 앱이에요.
 
-**[오링 내려받기](https://github.com/LEE-HJ38/oring-app/raw/main/oring-0.8.0.apk)** (안드로이드 8.0 이상)
+**[오링 내려받기](https://github.com/LEE-HJ38/oring-app/raw/main/oring-0.8.1.apk)** (안드로이드 8.0 이상)
 
 받은 파일을 열어 설치하면 돼요. 스토어 앱이 아니라서 "출처를 알 수 없는 앱" 안내가 나올 수 있어요. 다음부터는 앱 안에서 업데이트할 수 있어요.
 
